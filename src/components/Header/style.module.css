@@ -1,0 +1,81 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    padding: 0 40px;
+    background: linear-gradient(
+        to bottom,
+        rgba(16, 28, 50, 0.9) 0%,
+        rgba(10, 20, 36, 0) 100%
+    );
+    border-bottom: 1px solid rgba(59, 130, 246, 0.2);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logoText {
+    color: #fff;
+    font-style: italic;
+}
+
+.title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+    background: linear-gradient(180deg, #fff 0%, #a5f3fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    width: 100%;
+    text-align: center;
+    pointer-events: none; /* Let clicks pass through if overlapping layout */
+}
+
+/* Decorative lines under title */
+.title::after {
+    content: "";
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 400px;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--accent-cyan),
+        transparent
+    );
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-family: monospace; /* Tech look for time */
+    font-size: 16px;
+    color: var(--accent-cyan);
+}
+
+.icon {
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+
+.icon:hover {
+    opacity: 1;
+}
